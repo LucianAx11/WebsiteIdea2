@@ -1,6 +1,7 @@
 //Farflung Dates
 const Oct17_2026 = ["Pin a country with more sheep than people", "Pin a film where a Pixar film is set", "Pin a country with north, south, east, or west in its name, in English or its own language", "Pin a country with no army today", "Pin a country Britain has never invaded"]
 const Oct18_2026 = ["Pin a country whose film industry had a one-word nickname ending in -wood", "Pin a country where the Vikings built a settlement", "Pin a country where snow leopards live in the wild", "Pin a country that runs a research station in Antarctica", "Pin a country with a Paris Baguette bakery today"]
+const Oct19_2026 = ["Pin a country in the Commonwealth of Nations", "Pin a country a playable character in a Street Fighter game comes from", "Pin a country whose currency is called the franc", "Pin a country where a basketball player named the NBA's regular-season Most Valuble Player was born", "Pin a country that shares an island in the sea with another country"]
 //Farflung Qs
 const CountryMoreSheepPeopleFarflung = ["Chad", "Mauritania"]
 const CountryMoreSheepPeopleElusive = ["Iceland", "Libya", "South Sudan", "Turkmenistan"]
@@ -61,3 +62,5 @@ const ParisBaguetteBakeryElusive = ["Indonesia", "Malaysia", "Philippines"]
 const ParisBaguetteBakeryRare = ["Canada", "China", "Singapore", "United Kingdom", "Vietnam"]
 const ParisBaguetteBakeryUncommon = ["South Korea", "United States"]
 const ParisBaguetteBakeryCommon = ["France"]
+const CommonwealthOfNationsMembersFarflung = ["Brunei", "Dominica", "Gabon", "Gambia", "Grenada", "Kiribati", "Malawi", "Maldives", "Mauritius", "Nauru", "Sierra Leone", "Togo"]
+const CommonwealthOfNationsMembersElusive = ["Antigua and Barbuda", "Bahamas", "Bangladesh", "Barbados", "Belize", "Botswana", "Cameroon", "Cyprus", "Eswatini", "Fiji", "Ghana", "Guyana", "Jamaica", "Kenya", "Lesotho", "Malta", "Mozambique", "Namibia", "Nigeria", "Papua New Guinea", "Rwanda", "Saint Kitts and Nevis", "Saint Lucia", "Saint Vincent and the Grenadines", "Samoa", "Seychelles", "Singapore", "Solomon Islands", "Sri Lanka", "Tanzania", "Tonga", "Trinidad and Tobago", "Tuvalu", "Uganda", "Vanuatu", "Zambia"]
